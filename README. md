@@ -1,19 +1,19 @@
 # YOLO Object Detection
 
-Real-time object detection using YOLOv8 and OpenCV.
+Real-time object detection using YOLO model.
 
-## Features
-- Detects 80+ objects in images, video & webcam
-- Real-time detection
-- Easy to use
+## What's in this repo?
+- `Image model (5)` - Trained YOLO model file
 
 ## Tech Used
 - Python
-- YOLOv8 (Ultralytics)
+- YOLO (Ultralytics)
 - OpenCV
-- PyTorch
 
-## How to Run
-```bash
-pip install ultralytics opencv-python
-python detect.py
+## How to Use
+This model can be loaded with Ultralytics YOLO to detect objects in images / video / webcam.
+
+```python
+from ultralytics import YOLO
+model = YOLO("Image model (5)")
+model.predict(source="0", show=True)
