@@ -1,0 +1,7 @@
+from ultralytics import YOLO
+
+# Load your trained model
+model = YOLO("Image model (5)")
+
+# Run on webcam - 0 means webcam
+results = model.predict(source="0", show=True)
